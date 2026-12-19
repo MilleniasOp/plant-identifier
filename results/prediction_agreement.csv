@@ -1,0 +1,5 @@
+Outcome,Images
+Both correct,400
+Only CNN correct,12
+Only baseline correct,32
+Both wrong,6
