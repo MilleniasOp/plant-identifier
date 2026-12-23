@@ -81,13 +81,21 @@ Both models were evaluated on the same 450 test images.
 
     python -m pip install -r requirements.txt
 
-### 4. Train the baseline model
+### 4. Run the app
+
+    python -m streamlit run src/app.py
+
+The trained models are included, so no training or dataset images are
+needed to use the app.
+
+## Optional: Retraining and Evaluation
+
+These need the dataset images in `data/raw/`, which are not stored on GitHub.
 
     python src/baseline.py
-
-### 5. Run sample predictions
-
-    python src/predict_baseline.py
+    python src/train_cnn.py
+    python src/compare_models.py
+    python src/confusion_matrices.py
 
 ## Technologies Used
 
@@ -104,7 +112,7 @@ Both models were evaluated on the same 450 test images.
 
 Group name: ChloroPhylter
 
-### Member 1 - Dataset and Baseline
+### Deshawn Matthews - Dataset and Baseline
 
 - Dataset collection and cleaning
 - Dataset auditing
@@ -115,13 +123,13 @@ Group name: ChloroPhylter
 - Baseline validation
 - Baseline prediction function
 
-### Member 2 - CNN Development
+### Miguel Davy - CNN Development
 
 - CNN architecture
 - Model training and optimisation
 - CNN prediction function
 
-### Member 3 - Evaluation and Interface
+### Nathan Hansle - Evaluation and Interface
 
 - Model evaluation
 - Performance comparison
