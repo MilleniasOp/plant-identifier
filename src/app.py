@@ -29,7 +29,8 @@ def show_result(column, title, result):
         st.bar_chart(scores)
 
 
-st.title("Plant Identifier")
+st.set_page_config(page_title="ChloroPhylter")
+st.title("ChloroPhylter")
 st.write(
     "Upload a photo of a single leaf. The models only know these plants: "
     + ", ".join(pretty(name) for name in CLASS_NAMES)

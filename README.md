@@ -1,4 +1,4 @@
-# Plant Identifier Using Image Classification
+# ChloroPhylter: Plant Identifier Using Image Classification
 
 ## Course
 COMP3220 - Artificial Intelligence
@@ -56,8 +56,16 @@ image features.
 | Macro Recall | 95.56% |
 | Macro F1-Score | 95.54% |
 
-Final test results will be reported after both models
-have been evaluated on the shared test dataset.
+## Test Results
+
+Both models were evaluated on the same 450 test images.
+
+| Model | Accuracy | Macro Precision | Macro Recall | Macro F1 |
+|-------|----------|-----------------|--------------|----------|
+| Baseline (logistic regression) | 96.00% | 96.05% | 96.00% | 96.01% |
+| CNN | 91.56% | 91.66% | 91.56% | 91.46% |
+
+![Confusion matrices](results/confusion_matrices.png)
 
 ## Installation and Execution
 
@@ -93,6 +101,8 @@ have been evaluated on the shared test dataset.
 - Joblib
 
 ## Group Contributions
+
+Group name: ChloroPhylter
 
 ### Member 1 - Dataset and Baseline
 
