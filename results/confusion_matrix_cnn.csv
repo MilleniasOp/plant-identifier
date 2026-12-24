@@ -1,0 +1,6 @@
+actual \ predicted,apple,bell_pepper,cherry,corn,tomato
+apple,84,3,0,0,3
+bell_pepper,3,67,19,0,1
+cherry,1,7,82,0,0
+corn,0,1,0,89,0
+tomato,0,0,0,0,90

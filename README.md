@@ -1,4 +1,4 @@
-# Plant Identifier Using Image Classification
+# ChloroPhylter: Plant Identifier Using Image Classification
 
 ## Course
 COMP3220 - Artificial Intelligence
@@ -56,8 +56,16 @@ image features.
 | Macro Recall | 95.56% |
 | Macro F1-Score | 95.54% |
 
-Final test results will be reported after both models
-have been evaluated on the shared test dataset.
+## Test Results
+
+Both models were evaluated on the same 450 test images.
+
+| Model | Accuracy | Macro Precision | Macro Recall | Macro F1 |
+|-------|----------|-----------------|--------------|----------|
+| Baseline (logistic regression) | 96.00% | 96.05% | 96.00% | 96.01% |
+| CNN | 91.56% | 91.66% | 91.56% | 91.46% |
+
+![Confusion matrices](results/confusion_matrices.png)
 
 ## Installation and Execution
 
@@ -73,13 +81,21 @@ have been evaluated on the shared test dataset.
 
     python -m pip install -r requirements.txt
 
-### 4. Train the baseline model
+### 4. Run the app
+
+    python -m streamlit run src/app.py
+
+The trained models are included, so no training or dataset images are
+needed to use the app.
+
+## Optional: Retraining and Evaluation
+
+These need the dataset images in `data/raw/`, which are not stored on GitHub.
 
     python src/baseline.py
-
-### 5. Run sample predictions
-
-    python src/predict_baseline.py
+    python src/train_cnn.py
+    python src/compare_models.py
+    python src/confusion_matrices.py
 
 ## Technologies Used
 
@@ -94,7 +110,9 @@ have been evaluated on the shared test dataset.
 
 ## Group Contributions
 
-### Member 1 - Dataset and Baseline
+Group name: ChloroPhylter
+
+### Deshawn Matthews - Dataset and Baseline
 
 - Dataset collection and cleaning
 - Dataset auditing
@@ -105,13 +123,13 @@ have been evaluated on the shared test dataset.
 - Baseline validation
 - Baseline prediction function
 
-### Member 2 - CNN Development
+### Miguel Davy - CNN Development
 
 - CNN architecture
 - Model training and optimisation
 - CNN prediction function
 
-### Member 3 - Evaluation and Interface
+### Nathan Hansle - Evaluation and Interface
 
 - Model evaluation
 - Performance comparison
